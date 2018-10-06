@@ -1,1 +1,1 @@
-### # Welcome to the Sapphire Theme wiki!
+### Welcome to the Sapphire Theme wiki!
