@@ -3,17 +3,21 @@ Before you proceed [Check Requirements](https://github.com/Sujaykumarh/lightdm-t
 
 <br>
 
+# Download
+
+<br>
+
 ## Install for ARCH based Distros
 
 Install the AUR package [`lightdm-webkit2-theme-sapphire`](https://aur.archlinux.org/packages/lightdm-webkit2-theme-sapphire/)
 
 See the [AUR wiki page](https://wiki.archlinux.org/index.php/Arch_User_Repository) for information on how to install from the AUR.
 
+Follow [setup]() after install via AUR
+
 <br>
 
 ## For other Distros
-
-### Download
 
 Download the latest Release package [HERE](https://github.com/Sujaykumarh/lightdm-theme-sapphire/releases)
 
@@ -21,17 +25,21 @@ Download the latest Release package [HERE](https://github.com/Sujaykumarh/lightd
 
 ### How to install Manually
 
-1. Extract the downloaded `.zip or .tar.gz` to your lightdm-webkit2-greeter themes directory, located at 
+Extract the downloaded `.zip or .tar.gz` to your lightdm-webkit2-greeter themes directory, located at 
 
    `/usr/share/lightdm-webkit/themes/`
 
     copy the `lightdm-theme-sapphire` Directory inside archive extracted folder `lightdm-theme-sapphire-{latest-version}`
 
-2. Set the lightdm-theme-sapphire as default theme for login by modifying lightdm-webkit2-greeter.conf, located at
+<br>
+
+# Setup Theme
+
+To set the `lightdm-theme-sapphire` as default theme for login by modifying lightdm-webkit2-greeter.conf, located at
 
    `/etc/lightdm/lightdm-webkit2-greeter.conf`
 
-   Modify [greeter] and set
+   Modify [greeter] section and set
    
    `webkit_theme  = lightdm-theme-sapphire`
 
