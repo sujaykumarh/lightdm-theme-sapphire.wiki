@@ -1,11 +1,9 @@
 ## NOTE:
 Before you proceed [Check Requirements](https://github.com/Sujaykumarh/lightdm-theme-sapphire/wiki#requirements)
 
-<br>
+***
 
 # Download
-
-<br>
 
 ## For ARCH based Distros
 
@@ -21,9 +19,7 @@ Follow [setup](https://github.com/Sujaykumarh/lightdm-theme-sapphire/wiki/Downlo
 
 Download the latest Release package [HERE](https://github.com/Sujaykumarh/lightdm-theme-sapphire/releases)
 
-<br>
-
-### Setup Manually
+#### Setup Manually
 
 Extract the downloaded `.zip or .tar.gz` to your lightdm-webkit2-greeter themes directory, located at 
 
@@ -31,7 +27,7 @@ Extract the downloaded `.zip or .tar.gz` to your lightdm-webkit2-greeter themes 
 
     copy the `lightdm-theme-sapphire` Directory inside archive extracted folder `lightdm-theme-sapphire-{latest-version}`
 
-<br>
+***
 
 # Setup Theme
 
