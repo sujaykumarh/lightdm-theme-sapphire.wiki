@@ -7,13 +7,13 @@ Before you proceed [Check Requirements](https://github.com/Sujaykumarh/lightdm-t
 
 <br>
 
-## Install for ARCH based Distros
+## For ARCH based Distros
 
 Install the AUR package [`lightdm-webkit2-theme-sapphire`](https://aur.archlinux.org/packages/lightdm-webkit2-theme-sapphire/)
 
 See the [AUR wiki page](https://wiki.archlinux.org/index.php/Arch_User_Repository) for information on how to install from the AUR.
 
-Follow [setup]() after install via AUR
+Follow [setup](https://github.com/Sujaykumarh/lightdm-theme-sapphire/wiki/Download-and-Install#setup-theme) after install via AUR
 
 <br>
 
@@ -23,7 +23,7 @@ Download the latest Release package [HERE](https://github.com/Sujaykumarh/lightd
 
 <br>
 
-### How to install Manually
+### Setup Manually
 
 Extract the downloaded `.zip or .tar.gz` to your lightdm-webkit2-greeter themes directory, located at 
 
