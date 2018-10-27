@@ -11,7 +11,7 @@ Install the AUR package [`lightdm-webkit2-theme-sapphire`](https://aur.archlinux
 
 See the [AUR wiki page](https://wiki.archlinux.org/index.php/Arch_User_Repository) for information on how to install from the AUR.
 
-Follow [setup](https://github.com/Sujaykumarh/lightdm-theme-sapphire/wiki/Download-and-Install#setup-theme) after install via AUR
+Follow [theme setup](https://github.com/Sujaykumarh/lightdm-theme-sapphire/wiki/Download-and-Install#setup-theme) after install via AUR
 
 <br>
 
@@ -25,7 +25,9 @@ Extract the downloaded `.zip or .tar.gz` to your lightdm-webkit2-greeter themes 
 
    `/usr/share/lightdm-webkit/themes/`
 
-    copy the `lightdm-theme-sapphire` Directory inside archive extracted folder `lightdm-theme-sapphire-{latest-version}`
+copy the `lightdm-theme-sapphire` Directory inside archive extracted folder `lightdm-theme-sapphire-{latest-version}`
+
+Follow [theme setup](https://github.com/Sujaykumarh/lightdm-theme-sapphire/wiki/Download-and-Install#setup-theme) after manual setup
 
 ***
 
