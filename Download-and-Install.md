@@ -27,7 +27,7 @@ Extract the downloaded `.zip or .tar.gz` to your lightdm-webkit2-greeter themes 
 
 copy the `lightdm-theme-sapphire` Directory inside archive extracted folder `lightdm-theme-sapphire-{latest-version}`
 
-Follow [theme setup](https://github.com/Sujaykumarh/lightdm-theme-sapphire/wiki/Download-and-Install#setup-theme) after manual setup
+Follow [theme setup](https://github.com/Sujaykumarh/lightdm-theme-sapphire/wiki/Download-and-Install#setup-theme) after this manual setup
 
 ***
 
