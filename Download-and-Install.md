@@ -21,9 +21,7 @@ Download the latest Release package [HERE](https://github.com/Sujaykumarh/lightd
 
 #### Setup Manually
 
-Extract the downloaded `.zip or .tar.gz` to your lightdm-webkit2-greeter themes directory, located at 
-
-   `/usr/share/lightdm-webkit/themes/`
+Extract the downloaded `.zip or .tar.gz` to your lightdm-webkit2-greeter themes directory, located at `/usr/share/lightdm-webkit/themes/`
 
 copy the `lightdm-theme-sapphire` Directory inside archive extracted folder `lightdm-theme-sapphire-{latest-version}`
 
